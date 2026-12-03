@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="./favicon.png" />
+    <meta name="author" content="094CY" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PolicyBuddy</title>
+    <script>
+      // 首屏前同步持久化主题，避免深浅色闪屏；App.tsx 的 useEffect 仍为运行时权威来源
+      (function () {
+        try {
+          var raw = localStorage.getItem('policy-calibration-store');
+          var theme = raw && JSON.parse(raw).state && JSON.parse(raw).state.settings && JSON.parse(raw).state.settings.theme;
+          if (theme === 'light') document.documentElement.classList.remove('dark');
+          else document.documentElement.classList.add('dark');
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

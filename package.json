@@ -1,0 +1,22 @@
+{
+  "name": "policybuddy",
+  "version": "1.0.0",
+  "description": "PolicyBuddy - AI 政策校准与材料撰写浏览器应用",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "npm --prefix backend run dev",
+    "build": "npm run build:frontend && npm run build:backend",
+    "build:frontend": "npm --prefix frontend run build",
+    "build:backend": "npm --prefix backend run build",
+    "bootstrap": "npm --prefix frontend install --include=dev && npm --prefix backend install --include=dev",
+    "test:smoke": "node backend/scripts/smoke-test.mjs",
+    "rebuild:native": "npm --prefix backend rebuild better-sqlite3"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0",
+    "typescript": "^5.7.0",
+    "wait-on": "^8.0.0"
+  }
+}

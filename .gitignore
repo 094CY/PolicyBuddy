@@ -1,0 +1,51 @@
+# 复制为发布副本根目录的 .gitignore，按项目目录结构调整
+# 不要保留主项目中「忽略发布副本自身」之类的规则
+
+# 密钥与环境
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.key
+.npmrc
+
+# 本地数据（用户数据、上传、数据库、日志）
+data/
+uploads/
+backups/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+npm-debug.log*
+
+# 构建产物
+dist/
+build/
+out/
+release/
+.next/
+coverage/
+
+# 依赖
+node_modules/
+__pycache__/
+.venv/
+venv/
+
+# 系统与编辑器
+.DS_Store
+**/.DS_Store
+._*
+.vscode/
+.idea/
+*.sw?
+
+# AI 协作工具配置（不随源码发布）
+.codebuddy/
+.cursor/
+.claude/
+CLAUDE.md
+AGENTS.md
+.cursorrules

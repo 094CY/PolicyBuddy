@@ -1,0 +1,12 @@
+- generic [ref=e4]:
+  - generic [ref=e10]:
+    - heading "PolicyBuddy" [level=1] [ref=e11]
+    - paragraph [ref=e12]: AI 驱动的政策校准与材料撰写
+  - generic [ref=e13]:
+    - generic [ref=e14]:
+      - generic [ref=e15]: 用户名
+      - textbox "请输入用户名" [active] [ref=e20]
+    - generic [ref=e21]:
+      - generic [ref=e22]: 密码
+      - textbox "请输入密码" [ref=e27]
+    - button "登录" [disabled] [ref=e28]

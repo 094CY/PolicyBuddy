@@ -1,0 +1,44 @@
+- generic [ref=f1e3]:
+  - complementary [ref=f1e4]:
+    - generic [ref=f1e5]:
+      - generic [ref=f1e6]:
+        - generic [ref=f1e7]: PolicyBuddy
+        - generic [ref=f1e8]:
+          - button "切换到深色模式" [ref=f1e9] [cursor=pointer]
+          - button "收起" [ref=f1e12] [cursor=pointer]
+      - generic [ref=f1e16]:
+        - button "新任务" [ref=f1e17] [cursor=pointer]
+        - button "政策链" [ref=f1e20] [cursor=pointer]
+        - button "知识库" [ref=f1e26] [cursor=pointer]
+        - button "技能库" [ref=f1e30] [cursor=pointer]
+    - generic [ref=f1e35]:
+      - button "任务记录(0)" [expanded] [ref=f1e37] [cursor=pointer]:
+        - button "搜索任务记录" [ref=f1e44]
+      - paragraph [ref=f1e49]: 暂无任务记录
+    - button "设置" [ref=f1e51] [cursor=pointer]
+    - generic "拖拽调整宽度" [ref=f1e56]
+  - main [ref=f1e59]:
+    - generic [ref=f1e61]:
+      - generic [ref=f1e63]:
+        - button "校准模式" [ref=f1e64] [cursor=pointer]
+        - button "材料模式" [ref=f1e70] [cursor=pointer]
+        - button "对话模式" [ref=f1e76] [cursor=pointer]
+      - generic [ref=f1e79]:
+        - button "一致性校验" [ref=f1e80] [cursor=pointer]
+        - button "单文件解析" [ref=f1e85] [cursor=pointer]
+        - button "合规预审" [ref=f1e91] [cursor=pointer]
+        - button "执行清单" [ref=f1e95] [cursor=pointer]
+        - button "决策简报" [ref=f1e99] [cursor=pointer]
+      - generic [ref=f1e103]:
+        - generic [ref=f1e104]:
+          - generic [ref=f1e106]:
+            - button "上级政策文件" [ref=f1e107] [cursor=pointer]
+            - button "下级执行文件" [ref=f1e111] [cursor=pointer]
+          - textbox "上传上级政策与下级执行文件，说明需重点比对的条款、地区或口径…" [ref=f1e116]
+          - generic [ref=f1e117]:
+            - button "上传文件" [ref=f1e118] [cursor=pointer]
+            - button "技能" [ref=f1e123] [cursor=pointer]
+            - button "@知识库" [ref=f1e128] [cursor=pointer]
+            - button "演示本地模型" [ref=f1e132] [cursor=pointer]
+            - button "开始分析" [disabled] [ref=f1e140]
+        - paragraph [ref=f1e143]: AI 生成内容仅供参考，请核实重要信息
