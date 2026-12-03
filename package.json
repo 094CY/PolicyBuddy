@@ -2,7 +2,6 @@
   "name": "policybuddy",
   "version": "1.0.0",
   "description": "PolicyBuddy - AI 政策校准与材料撰写浏览器应用",
-  "private": true,
   "scripts": {
     "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
     "dev:frontend": "npm --prefix frontend run dev",
@@ -18,5 +17,11 @@
     "concurrently": "^9.0.0",
     "typescript": "^5.7.0",
     "wait-on": "^8.0.0"
+  },
+  "author": "094CY",
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/094CY/PolicyBuddy.git"
   }
 }
