@@ -9,7 +9,8 @@ import { CheckCircle2, AlertTriangle, Info, X } from 'lucide-react';
 export default function NotificationToast() {
   const notifications = useAppStore((s) => s.notifications);
   const [visibleId, setVisibleId] = useState<string | null>(null);
-  const latest = notifications.length > 0 ? notifications[notifications.length - 1] : null;
+  // 通知按新→旧插入，取首条才是最近一次操作反馈
+  const latest = notifications.length > 0 ? notifications[0] : null;
 
   useEffect(() => {
     if (!latest) return;

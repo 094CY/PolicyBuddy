@@ -442,7 +442,7 @@ export const useAppStore = create<AppState>()(
       // ── 通知管理 ──
       addNotification: (n) => set((state) => ({
         notifications: [
-          { ...n, id: `n_${Date.now()}`, read: false, createdAt: new Date().toISOString() },
+          { ...n, id: `n_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`, read: false, createdAt: new Date().toISOString() },
           ...state.notifications,
         ].slice(0, 50),
       })),
